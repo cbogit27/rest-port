@@ -29,7 +29,7 @@ export default function CardScroll() {
   useEffect(() => {
     const interval = setInterval(() => {
       scrollRef.current?.scrollBy({ left: 400, behavior: "smooth" });
-    }, 5000);
+    }, 10000);
     return () => clearInterval(interval);
   }, []);
 
