@@ -33,7 +33,7 @@ export  const CardsData = [
       id: 2,
       name: "ball out plug",
       image: "/img/club.jpg",
-      event: "You know where it's at. Let's get active",
+      event: "You know where it's at. Let's make ships active",
       logo: "/img/logo.png",
       date: "saturdays"
     },

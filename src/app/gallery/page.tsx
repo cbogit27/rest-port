@@ -1,5 +1,5 @@
-export default function Contact(){
+export default function Gallery(){
     return (      
-         <main>gallery page</main>
+         <main className="h-screen">gallery page</main>
     )
 }

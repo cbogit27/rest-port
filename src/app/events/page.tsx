@@ -1,5 +1,5 @@
-export default function Contact(){
+export default function Events(){
     return (      
-         <main>events page</main>
+         <main className="h-screen">events page</main>
     )
 }

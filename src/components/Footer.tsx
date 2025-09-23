@@ -7,8 +7,8 @@ import Link from "next/link";
 
 export default function Footer() {
     return (
-        <footer className="bg-gray-800 mt-auto px-4 md:px-0 py-24">
-            <div className="flex flex-col md:flex-row justify-between mb-4 space-y-8 container mb-8 mx-auto max-w-7xl">
+        <footer className="bg-gray-900 mt-auto px-4 md:px-0 py-8">
+            <div className="flex flex-col md:flex-row justify-between h-56 gap-8 container mb-6 mx-auto max-w-7xl">
                 <div className="flex flex-col w-64">
                     <div className="relative overflow-hidden w-56">
                         <Image src={LOGO} alt="logo" width={300} height={50} className="object-cover shadow-md"/>

@@ -1,5 +1,5 @@
 export default function Contact(){
     return (      
-         <main>contact page</main>
+         <main className="h-screen">contact page</main>
     )
 }

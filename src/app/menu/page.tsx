@@ -3,7 +3,7 @@ import FoodLayout from "./components/FoodLayout";
 
 export default function Menu(){
     return (
-        <main>
+        <main className="">
             <FoodLayout/>
             <DrinkLayout/>
         </main>

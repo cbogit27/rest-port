@@ -1,5 +1,5 @@
-export default function Contact(){
+export default function Reservations(){
     return (      
-         <main>reservations page</main>
+         <main className="h-screen">reservations page</main>
     )
 }
