@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export default function Footer() {
     return (
-        <footer className="bg-gray-900 mt-auto px-4 md:px-0 py-8">
+        <footer className="bg-slate-600/50 mt-auto px-4 md:px-0 py-8">
             <div className="flex flex-col md:flex-row justify-between h-56 gap-8 container mb-6 mx-auto max-w-7xl">
                 <div className="flex flex-col w-64">
                     <div className="relative overflow-hidden w-56">
