@@ -55,7 +55,7 @@ export default function CardScroll() {
       {/* Scrollable Card Container */}
       <div
         ref={scrollRef}
-        className="flex gap-2 overflow-x-auto scroll-smooth touch-pan-x snap-x snap-mandatory p-2 scrollbar-hide"
+        className="flex gap-2 scroll overflow-x-auto scroll-smooth touch-pan-x snap-x snap-mandatory p-2 scrollbar-hide"
       >
         {ScrollData.map((item: Props) => (
           <div
