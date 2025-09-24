@@ -117,7 +117,7 @@ export default function Navbar() {
         </Link>
 
         <Link href="/reservations">
-          <button className="bg-transparent hover:bg-emerald-400 text-emerald-600 hover:text-white border border-emerald-600 rounded-3xl px-6 py-2 uppercase text-sm font-normal transition-all duration-300">
+          <button className="bg-transparent hover:bg-white text-emerald-600 hover:text-black border border-emerald-600 rounded-3xl px-6 py-2 uppercase text-sm font-normal transition-all duration-300">
             Make a Reservation
           </button>
         </Link>
