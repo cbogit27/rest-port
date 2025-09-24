@@ -5,6 +5,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
 import { ScrollData } from "../index";
 import { useRef, useEffect } from "react";
+import Link from "next/link";
 
 interface Props {
   id: number;
@@ -55,14 +56,15 @@ export default function CardScroll() {
       {/* Scrollable Card Container */}
       <div
         ref={scrollRef}
-        className="flex gap-2 overflow-x-auto scroll-smooth touch-pan-x snap-x snap-mandatory p-2 scroll-hide"
+        className="flex gap-0 overflow-x-auto scroll-smooth touch-pan-x snap-x snap-mandatory p-2 scroll-hide"
       >
         {ScrollData.map((item: Props) => (
-          <div
+          <Link
+             href={"/events"}
             key={item.id}
-            className="min-w-[430px] md:min-w-[485px] snap-start"
+            className="min-w-[440px] md:min-w-[485px] snap-start"
           >
-            <div className="relative h-[600px] w-full overflow-hidden shadow-lg hover:scale-[1.02] transition-transform duration-300">
+            <div className="relative h-[600px] w-full overflow-hidden shadow-lg hover:scale-[1.02] transition-transform duration-500 cursor-pointer">
               <Image
                 src={item.image}
                 alt={item.name}
@@ -95,7 +97,7 @@ export default function CardScroll() {
                 </div>
               </div>
             </div>
-          </div>
+          </Link>
         ))}
       </div>
     </section>
