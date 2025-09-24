@@ -7,7 +7,7 @@ export default function DrinkLayout() {
     <main>
       {/* Hero Section */}
       <section className="sticky top-0 z-0 h-[500px] w-full">
-        <div className="absolute inset-0 bg-[url('/img/drinks.jpg')] bg-cover bg-no-repeat -top-60 z-0 object-fit">
+        <div className="absolute inset-0 bg-[url('/img/drinks.jpg')] bg-cover bg-no-repeat -top-50 z-0 object-fit">
           <div className="absolute inset-0 bg-black/30"></div>
           {/* <div className="absolute inset-0 flex items-center justify-center">
             <h1 className="text-4xl text-white font-extrabold uppercase">drinks menu</h1>
