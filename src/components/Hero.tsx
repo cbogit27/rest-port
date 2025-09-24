@@ -18,7 +18,7 @@ export default function Hero(){
                         <h3 className="text-white font-extrabold text-4xl">Lorem ipsum dolor sit amet adipisicing elit.</h3>
                         <p className="text-white font-md text-normal">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil minus tempore delectus.</p>
                         <div className="py-8">     
-                        <button className="border border-gray-200 rounded-3xl bg-transparent text-emerald-400 text-sm font-normal px-6 py-2 mt-4 uppercase tracking-wider">check out upcoming events</button>
+                        <button className="border border-gray-200 rounded-3xl bg-transparent text-emerald-400 hover:bg-emerald-400 hover:text-white text-sm font-normal px-6 py-2 mt-4 uppercase tracking-wider cursor-pointer">check out upcoming events</button>
                         </div>
                     </div>
 

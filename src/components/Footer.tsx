@@ -37,7 +37,7 @@ export default function Footer() {
                         <div className="flex gap-4 justify-center lg:justify-start">
                             <span className="text-emerald-500 font-light mt-1 flex-shrink-0"><FaLocationArrow size={15}/></span>
                             <span className="uppercase">
-                                <p className="text-sm font-medium text-emerald-600">Visit our store</p>
+                                <Link href={"/"} className="text-sm font-medium text-emerald-600">Visit our store</Link>
                             </span>
                         </div>
                     </div>
@@ -77,13 +77,13 @@ export default function Footer() {
                     <p className="text-md mt-6 lg:mt-8 font-light">Interact with us on our socials...</p>
                     <div className="flex gap-6 mt-4 justify-center lg:justify-start">
                         <div className="cursor-pointer hover:scale-110 transition-transform duration-300">
-                            <FaInstagram size={40} className="text-md font-light bg-black/30 rounded-full p-2 hover:bg-emerald-600/30 transition-colors duration-300"/>
+                            <FaInstagram size={40} className="text-md font-light bg-black/30 text-white rounded-full p-2 hover:bg-white hover:text-black transition-colors duration-300"/>
                         </div>
                         <div className="cursor-pointer hover:scale-110 transition-transform duration-300">
-                            <FaTiktok size={40} className="text-md font-light bg-black/30 rounded-full p-2 hover:bg-emerald-600/30 transition-colors duration-300"/>
+                            <FaTiktok size={40} className="text-md font-light bg-black/30 text-white rounded-full p-2 hover:bg-white hover:text-black transition-colors duration-300"/>
                         </div>
                         <div className="cursor-pointer hover:scale-110 transition-transform duration-300">
-                            <FaYoutube size={40} className="text-md font-light bg-black/30 rounded-full p-2 hover:bg-emerald-600/30 transition-colors duration-300"/>
+                            <FaYoutube size={40} className="text-md font-light bg-black/30 text-white rounded-full p-2 hover:bg-white hover:text-black transition-colors duration-300"/>
                         </div>
                     </div>
                 </div>

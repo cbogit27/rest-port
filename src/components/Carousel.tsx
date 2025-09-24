@@ -22,7 +22,7 @@ export default function Carousel() {
               </div>
               <div className="absolute inset-0 bg-black/50 hover:bg-black/60"></div>
               <Link href={item.url}>
-              <h3 className="absolute inset-0 top-80 left-0 p-4 text-emerald-500 cursor-pointer text-xl font-semibold uppercase">{item.name}</h3>
+              <h3 className="absolute inset-0 top-80 left-0 p-4 text-emerald-500 hover:text-emerald-300 cursor-pointer text-xl font-semibold uppercase">{item.name}</h3>
               </Link>
         
             </div>

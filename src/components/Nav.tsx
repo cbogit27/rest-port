@@ -101,11 +101,11 @@ export default function Navbar() {
             whileTap={{ scale: 0.95 }}
             transition={{ duration: 0.2 }}
           >
-            <NavLink href="/reservations">
-              <button className="bg-emerald-600 text-white hover:bg-emerald-700 rounded-3xl px-6 py-2 uppercase text-sm font-light transition-all duration-300 shadow-lg hover:shadow-emerald-500/25">
+            <Link href="/reservations">
+              <button className="bg-emerald-600 text-white hover:bg-white hover:text-emerald-800 rounded-3xl px-6 py-2 uppercase text-sm font-light transition-all duration-300 shadow-lg hover:shadow-emerald-500/25">
                 Make a Reservation
               </button>
-            </NavLink>
+            </Link>
           </motion.div>
         </div>
       </div>
@@ -116,11 +116,11 @@ export default function Navbar() {
           <Image src={LOGO} alt="logo image" width={150} height={50} />
         </Link>
 
-        <NavLink href="/reservations">
+        <Link href="/reservations">
           <button className="bg-transparent hover:bg-emerald-400 text-emerald-600 hover:text-white border border-emerald-600 rounded-3xl px-6 py-2 uppercase text-sm font-normal transition-all duration-300">
             Make a Reservation
           </button>
-        </NavLink>
+        </Link>
 
         <motion.button
           onClick={() => setIsOpen(!isOpen)}
