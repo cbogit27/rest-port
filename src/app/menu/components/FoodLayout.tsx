@@ -27,7 +27,7 @@ export default function FoodLayout() {
               {EatsMenu.smallBites.map((item) => (
                 <div key={item.id} className="space-y-2">
                   <div className="flex justify-between items-center">
-                    <h3 className="text-xl font-normal text-gray-700 uppercase">{item.name}</h3>
+                    <h3 className="text-lg md:text-xl font-normal text-gray-700 uppercase">{item.name}</h3>
                     <Dots />
                   </div>
                   <p className="text-gray-500">{item.desc}</p>
@@ -45,7 +45,7 @@ export default function FoodLayout() {
               {EatsMenu.pizzas.map((item) => (
                 <div key={item.id} className="space-y-2">
                   <div className="flex justify-between items-center">
-                    <h3 className="text-xl font-normal text-gray-700 uppercase">{item.name}</h3>
+                    <h3 className="text-lg md:text-xl font-normal text-gray-700 uppercase">{item.name}</h3>
                     <Dots />
                   </div>
                   <p className="text-gray-500">{item.desc}</p>
@@ -63,7 +63,7 @@ export default function FoodLayout() {
               {EatsMenu.pastas.map((item) => (
                 <div key={item.id} className="space-y-2">
                   <div className="flex justify-between items-center">
-                    <h3 className="text-xl font-normal text-gray-700 uppercase">{item.name}</h3>
+                    <h3 className="text-lg md:text-xl font-normal text-gray-700 uppercase">{item.name}</h3>
                     <Dots />
                   </div>
                   <p className="text-gray-500">{item.desc}</p>
@@ -81,7 +81,7 @@ export default function FoodLayout() {
               {EatsMenu.main.map((item) => (
                 <div key={item.id} className="space-y-2">
                   <div className="flex justify-between items-center">
-                    <h3 className="text-xl font-normal text-gray-700 uppercase">{item.name}</h3>
+                    <h3 className="text-lg md:text-xl font-normal text-gray-700 uppercase">{item.name}</h3>
                     <Dots />
                   </div>
                   <p className="text-gray-500">{item.desc}</p>
