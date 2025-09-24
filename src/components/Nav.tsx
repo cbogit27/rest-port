@@ -111,10 +111,10 @@ export default function Navbar() {
       </div>
 
       {/* Mobile Nav */}
-      <div className="md:hidden flex flex-col items-center justify-center space-y-4">
-        <NavLink href="/" className="block">
+      <div className="md:hidden flex flex-col items-center justify-center space-y-2">
+        <Link href="/" className="block">
           <Image src={LOGO} alt="logo image" width={150} height={50} />
-        </NavLink>
+        </Link>
 
         <NavLink href="/reservations">
           <button className="bg-transparent hover:bg-emerald-400 text-emerald-600 hover:text-white border border-emerald-600 rounded-3xl px-6 py-2 uppercase text-sm font-normal transition-all duration-300">
@@ -149,7 +149,7 @@ export default function Navbar() {
             className="md:hidden fixed top-0 left-0 w-full h-screen bg-gradient-to-br from-gray-900 to-black z-50 overflow-y-auto"
           >
             <motion.div 
-              className="flex flex-col items-center justify-center h-full space-y-8 text-2xl font-light p-8"
+              className="flex flex-col items-center justify-center h-full space-y-4 text-2xl font-light p-8"
               variants={containerVariants}
               initial="closed"
               animate="open"
