@@ -23,7 +23,7 @@ export default function ScrollToTopButton() {
     visible && (
       <button
         onClick={scrollToTop}
-        className="fixed bottom-10 right-8 z-50 bg-gray-300 text-black p-2 shadow-sm shadow-black transition-all duration-500 cursor-pointer"
+        className="fixed bottom-10 right-8 z-50 bg-gray-300 hover:bg-gray-800 hover:text-white text-black p-2 shadow-sm shadow-black transition-all duration-500 cursor-pointer"
         aria-label="Scroll to top"
       >
         <ChevronUp size={30} />
