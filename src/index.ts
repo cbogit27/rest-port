@@ -23,7 +23,7 @@ export  const CardsData = [
  export const ScrollData = [
     {
       id: 1,
-      name: "karaoke nights",
+      name: "karaoke plug",
       image: "/img/music.jpg",
       event: "Get you groove on with friends and loved ones.",
       logo: "/img/logo.png",
@@ -31,7 +31,7 @@ export  const CardsData = [
     },
     {
       id: 2,
-      name: "ball out plug",
+      name: "Xtreme heat",
       image: "/img/club.jpg",
       event: "You know where it's at. Let's make ships active",
       logo: "/img/logo.png",
@@ -48,7 +48,7 @@ export  const CardsData = [
     },
     {
       id: 5,
-      name: "get Artsy with us",
+      name: "get Artsy",
       image: "/img/perform.jpg",
       event: "Watch masters create & exhibit with style",
       logo: "/img/logo.png",
@@ -56,9 +56,9 @@ export  const CardsData = [
     },
     {
       id: 6,
-      name: "Rythms of life",
+      name: "Rythms & you",
       image: "/img/events.jpg",
-      event: 'lets break it down with some of the best oldies',
+      event: 'Lets break it down with some of the best oldies',
       logo: "/img/logo.png",
       date: "thursdays"
     },
