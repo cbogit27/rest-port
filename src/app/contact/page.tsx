@@ -1,5 +1,9 @@
+import MotionWrapper from "@/components/MotionWrapper";
+
 export default function Contact(){
     return (      
-         <main className="h-screen">contact page</main>
+         <MotionWrapper>
+            <main className="h-screen">contact page</main>
+         </MotionWrapper>
     )
 }

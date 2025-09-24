@@ -23,7 +23,7 @@ export default function Hero(){
                     </div>
 
                      <div className="flex justify-between pt-36">
-                            <h3 className="text-sm font-normal font-mono text-white tracking-tightest md:tracking-wide">We are social, EXPLORE...</h3>
+                            <h3 className="text-sm font-normal text-white tracking-tightest md:tracking-wide">We are social, EXPLORE...</h3>
                             <ul className="flex gap-4 md:gap-8">
                                 <li className="cursor-pointer text-gray-400 hover:text-white"><FaYoutube /></li>
                                 <li className="cursor-pointer text-gray-400 hover:text-white"><FaInstagram /></li>

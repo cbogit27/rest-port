@@ -47,7 +47,7 @@ export default function ReviewsCard() {
                 <div className="w-100 py-2 md:py-4 px-6 md:px-18 top-20 right-0 md:right-20">
                 <RiDoubleQuotesL size={30} className="mt-30 md:mt-0 md:ml-14 text-start  justify-start md:justify-end text-xl font-extrabold text-black"/>
                 <p className="mt-30 md:mt-0 md:ml-14 text-gray-700 text-base leading-relaxed text-start justify-start md:justify-end">{item.review}</p>
-                <p className="text-md font-semibold font-mono text-gray-800 mb-8 md:ml-14 text-start  justify-start md:justify-end mt-2 md:mt-8">{item.name}</p>
+                <p className="text-xl font-bold text-gray-800 mb-8 md:ml-14 text-start  justify-start md:justify-end mt-2 md:mt-8">{item.name}</p>
                 </div>
             </div>
           </div>

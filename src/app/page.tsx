@@ -2,12 +2,14 @@ import CardScroll from "@/components/CardScroll";
 import Carousel from "@/components/Carousel";
 import Hero from "@/components/Hero";
 import ImgTxt from "@/components/ImgTxt";
+import MotionWrapper from "@/components/MotionWrapper";
 import PlaylistCard from "@/components/PlaylistCard";
 import ReviewsCard from "@/components/Reviews";
 
 export default function Home() {
   return (
-    <main className="h-full">
+    <MotionWrapper>
+      <main className="h-full">
       <Hero/>
       <CardScroll/>
       <ImgTxt/>
@@ -15,5 +17,6 @@ export default function Home() {
       <PlaylistCard/>
       <ReviewsCard/>
     </main>
+    </MotionWrapper>
   );
 }

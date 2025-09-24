@@ -1,5 +1,9 @@
+import MotionWrapper from "@/components/MotionWrapper";
+
 export default function Gallery(){
     return (      
-         <main className="h-screen">gallery page</main>
+         <MotionWrapper>
+            <main className="h-screen">gallery page</main>
+         </MotionWrapper>
     )
 }
