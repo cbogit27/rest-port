@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Nav";
 import Footer from "@/components/Footer";
 import { ViewTransitions } from 'next-view-transitions';
+import ScrollToTopButton from "@/components/ScrollToTopButton";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-cormorant",
@@ -33,6 +34,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
+          <ScrollToTopButton/>
         </body>
       </html>
     </ViewTransitions>
