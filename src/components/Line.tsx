@@ -1,7 +1,7 @@
 export default function Line() {
-  return (
-    <div className="w-full">
-      <hr className="border-t-2 border-emerald-900 w-36 p-4 mx-auto" />
-    </div>
-  );
+    return (
+        <div className="mt-2">
+            <hr className="w-14 text-emerald-400"/>
+        </div>
+    )
 }
