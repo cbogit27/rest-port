@@ -69,14 +69,14 @@ export default function NavLink({
     <Link
       href={href}
       onClick={handleClick}
-      className={`relative p-2 cursor-pointer transition-all duration-300 group ${
+      className={`relative p-2 cursor-pointer transition-all duration-500 group ${
         isActive 
           ? "text-emerald-400 font-semibold" 
           : "text-emerald-600 hover:text-emerald-300"
       } ${className}`}
     >
       <span className="relative z-10">{children}</span>
-      <span className={`absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-400 transition-all duration-300 group-hover:w-full ${
+      <span className={`absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-400 transition-all duration-500 group-hover:w-full ${
         isActive ? 'w-full' : ''
       }`} />
     </Link>

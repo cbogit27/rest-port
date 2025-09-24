@@ -5,7 +5,7 @@ import FoodLayout from "./components/FoodLayout";
 export default function Menu(){
     return (
         <MotionWrapper>
-            <main className="h-full">
+            <main>
             <FoodLayout/>
             <DrinkLayout/>
         </main>

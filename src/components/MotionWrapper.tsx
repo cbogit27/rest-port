@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, HTMLMotionProps, Variants } from 'framer-motion';
+import { motion, HTMLMotionProps } from 'framer-motion';
 import { usePathname } from 'next/navigation';
 import { ReactNode, useEffect } from 'react';
 
