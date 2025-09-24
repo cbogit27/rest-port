@@ -7,7 +7,7 @@ export default function FoodLayout() {
     <main>
       {/* Hero Section */}
       <section className="sticky top-0 z-0 h-[500px] w-full">
-        <div className="absolute inset-0 bg-[url('/img/filet.jpg')] bg-cover bg-no-repeat z-0">
+        <div className="absolute inset-0 bg-[url('/img/good-eat.jpg')] bg-cover bg-no-repeat  z-0 object-fit">
           <div className="absolute inset-0 bg-black/30"></div>
           <div className="absolute inset-0 flex items-center justify-center">
             <h1 className="text-4xl text-white font-extrabold uppercase">eats menu</h1>
