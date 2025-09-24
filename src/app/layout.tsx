@@ -13,7 +13,7 @@ const cormorant = Cormorant_Garamond({
 
 export const metadata: Metadata = {
   title: {
-    template: '%s | Eats & Drinks',
+    template: '%s - Eats & Drinks - Premium Dining Experience',
     default: 'Eats & Drinks - Premium Dining Experience'
   },
   description: "Experience exceptional cuisine and cocktails in an immersive atmosphere",

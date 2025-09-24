@@ -77,7 +77,7 @@ export default function CardScroll() {
 
               <div className="absolute bottom-4 left-4 right-4 z-0">
                 <div className="flex flex-col gap-8 items-start justify-center mb-24">
-                  <button className="px-8 py-4 text-emerald-500 text-4xl font-extrabold uppercase cursor-pointer mb-18">
+                  <button className="px-8 py-4 text-zinc-100 text-3xl font-extrabold uppercase cursor-pointer mb-18">
                     {item.name}
                   </button>
                   <h3 className="text-white text-2xl font-bold italic px-8">
