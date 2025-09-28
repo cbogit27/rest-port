@@ -1,5 +1,6 @@
 import CardScroll from "@/components/CardScroll";
 import Carousel from "@/components/Carousel";
+import CTA from "@/components/CTA";
 import Hero from "@/components/Hero";
 import ImgTxt from "@/components/ImgTxt";
 import MotionWrapper from "@/components/MotionWrapper";
@@ -16,6 +17,7 @@ export default function Home() {
       <Carousel/>
       <PlaylistCard/>
       <ReviewsCard/>
+      <CTA/>
     </main>
     </MotionWrapper>
   );
