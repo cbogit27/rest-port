@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function ImgTxt() {
     return (
-        <section className="relative bg-black z-10">
+        <section className="relative bg-gradient-to-br from-gray-900 via-black to-gray-800 z-10">
             <div className="container mx-auto max-w-7xl  grid grid-cols-1 md:grid-cols-2 gap-12 p-14">
                 <div className="w-full h-64 overflow-hidden relative">
                 <Image src={FOOD} alt="food image" width={800} height={800} className="shadow-md shadow-black object-contain"/>
