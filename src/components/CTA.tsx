@@ -4,9 +4,9 @@ import Line from "./Line";
 
 export default function CTA(){
     return (
-        <section className="bg-gradient-to-br from-gray-900 via-black to-gray-800 z-10 pt-8 relative">
+        <section className="bg-gradient-to-br from-gray-900 via-black to-gray-800 z-10 relative">
             <div className="container mx-auto max-w-7xl">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-24 z-0 bottom-0">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-24 z-0 bottom-0 top-0">
                 <div className="relative overflow-hidden h-96 w-full">
                     <Image src={IMG}  alt="image" className="object-fit"/>
                 </div>
