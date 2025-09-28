@@ -11,7 +11,7 @@ export default function CTA(){
                     <Image src={IMG}  alt="image" className="object-fit"/>
                 </div>
                 <div>
-                        <div className="flex px-8 py-2 gap-8">
+                        <div className="flex px-8 pt-8 gap-8">
                             <Line/>
                             <h3 className="uppercase text-emerald-500 text-sm font-normal">Subscrbe to our newsletter</h3>
                             <Line/>
