@@ -10,7 +10,7 @@ export default function CTA(){
                 <div className="relative overflow-hidden h-96 w-full">
                     <Image src={IMG}  alt="image" className="object-fit"/>
                 </div>
-                <div>
+                <div className="space-y-4">
                         <div className="flex px-8 pt-0 md:pt-8 gap-8">
                             <Line/>
                             <h3 className="uppercase text-emerald-500 text-sm font-normal">Subscrbe to our newsletter</h3>
