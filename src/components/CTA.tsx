@@ -21,7 +21,7 @@ export default function CTA(){
                         <div className="">
                             <input name="email" placeholder="Enter email" className="w-full md:w-64 outline-none text-gray-300 text-normal font-normal border border-gray-700 px-6 py-2"/>
                         </div>
-                        <div>
+                        <div className="p-1">
                             <button className="uppercase text-sm font-normal rounded-3xl text-white bg-emerald-500 hover:bg-white hover:text-black py-2 px-6 tracking-wider cursor-pointer w-full md:w-content">Subscribe</button>
                         </div>
                     </div>
