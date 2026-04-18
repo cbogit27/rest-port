@@ -146,7 +146,7 @@ export default function Navbar() {
             initial="closed"
             animate="open"
             exit="closed"
-            className="md:hidden fixed top-0 left-0 w-full h-screen bg-gradient-to-br from-gray-900 to-black z-50 overflow-y-auto"
+            className="fixed left-0 top-0 z-50 h-[100dvh] w-full overflow-y-auto bg-gradient-to-br from-gray-900 to-black md:hidden"
           >
             <motion.div 
               className="flex flex-col items-center justify-center h-full space-y-4 text-2xl font-light p-8"
@@ -155,7 +155,7 @@ export default function Navbar() {
               animate="open"
               exit="closed"
             >
-              {menuItems.map((item, index) => (
+              {menuItems.map((item) => (
                 <motion.div
                   key={item.href}
                   variants={linkVariants}

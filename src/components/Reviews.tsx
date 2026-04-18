@@ -15,7 +15,7 @@ export default function ReviewsCard() {
     
     
 
-    <section className="relative bg-black z-10 container mx-auto max-w-7xl px-16 md:px-24 py-20 space-y-8">
+    <section className="relative z-10 mx-auto max-w-7xl space-y-8 bg-black px-5 py-16 sm:px-8 md:px-24 md:py-20">
     <div className="py-8">
         <div className="flex gap-4">
         <Line/>
@@ -23,16 +23,16 @@ export default function ReviewsCard() {
         <Line/>
     </div>
 
-    <div className="w-[400px] md:w-[700px] text-white">
+    <div className="w-full max-w-[700px] text-white">
         <p className="text-xl md:text-4xl font-extrabold py-2">Check out what our guests are saying about Eat & Drinks...</p>
     </div>
     </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-10">
         {ReviewsData.map((item: Props) => (
-          <div key={item.id} className="relative w-[400px] md:w-[500px]">
+          <div key={item.id} className="relative w-full md:w-[500px]">
             {/* Overlapping Image */}
-            <div className="absolute -top-10 md:-top-15 left-20 md:-left-15 z-10 w-full h-78 overflow-hidden p-2 md:p-8">
+            <div className="absolute -top-8 left-4 z-10 h-48 w-48 overflow-hidden p-2 md:-left-15 md:-top-15 md:h-78 md:w-full md:p-8">
               <Image
                 src={item.image}
                 alt={`Review by ${item.id}`}
@@ -43,11 +43,11 @@ export default function ReviewsCard() {
             </div>
 
             {/* Review Card */}
-            <div className="bg-white py-2 md:py-0 px-4 md:px-24 relative right-3 md:right-0 z-0">
-                <div className="w-100 py-2 md:py-4 px-8 md:px-18 top-20 right-5 md:right-24">
-                <RiDoubleQuotesL size={30} className="mt-30 md:mt-0 md:ml-14 text-start  justify-start md:justify-end text-xl font-extrabold text-black"/>
-                <p className="mt-30 md:mt-0 md:ml-14 text-gray-700 text-base leading-relaxed text-start justify-start md:justify-end">{item.review}</p>
-                <p className="text-xl font-bold text-gray-800 mb-8 md:ml-14 text-start  justify-start md:justify-end mt-2 md:mt-8">{item.name}</p>
+            <div className="relative z-0 bg-white px-4 py-2 pt-44 md:right-0 md:px-24 md:py-0 md:pt-2">
+                <div className="w-full px-2 py-4 md:px-18">
+                <RiDoubleQuotesL size={30} className="text-start text-xl font-extrabold text-black md:ml-14"/>
+                <p className="text-start text-base leading-relaxed text-gray-700 md:ml-14">{item.review}</p>
+                <p className="mb-8 mt-2 text-start text-xl font-bold text-gray-800 md:ml-14 md:mt-8">{item.name}</p>
                 </div>
             </div>
           </div>

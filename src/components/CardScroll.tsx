@@ -35,7 +35,7 @@ export default function CardScroll() {
   }, []);
 
   return (
-    <section className="z-10 px-8 py-14 relative bg-black">
+    <section className="relative z-10 bg-black px-4 py-12 sm:px-8 sm:py-14">
       {/* Chevron Buttons */}
       <button
         onClick={scrollLeft}
@@ -62,31 +62,31 @@ export default function CardScroll() {
           <Link
              href={"/events"}
             key={item.id}
-            className="min-w-[440px] md:min-w-[485px] snap-start"
+            className="min-w-[calc(100vw-4rem)] snap-start sm:min-w-[440px] md:min-w-[485px]"
           >
-            <div className="relative h-[600px] w-full overflow-hidden shadow-lg hover:scale-[1.02] transition-transform duration-500 cursor-pointer">
+            <div className="relative h-[480px] w-full cursor-pointer overflow-hidden shadow-lg transition-transform duration-500 hover:scale-[1.02] sm:h-[540px] md:h-[600px]">
               <Image
                 src={item.image}
                 alt={item.name}
-                width={800}
-                height={800}
+                fill
+                sizes="(max-width: 640px) calc(100vw - 4rem), (max-width: 768px) 440px, 485px"
                 className="object-cover"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
 
               <div className="absolute bottom-4 left-4 right-4 z-0">
-                <div className="flex flex-col gap-8 items-start justify-center mb-24">
-                  <button className="px-8 py-4 text-zinc-100 text-3xl font-extrabold uppercase cursor-pointer mb-18">
+                <div className="mb-16 flex flex-col items-start justify-center gap-5 sm:mb-24 sm:gap-8">
+                  <button className="mb-8 cursor-pointer px-4 py-3 text-2xl font-extrabold uppercase text-zinc-100 sm:mb-18 sm:px-8 sm:py-4 sm:text-3xl">
                     {item.name}
                   </button>
-                  <h3 className="text-white text-2xl font-bold italic px-8">
+                  <h3 className="px-4 text-xl font-bold italic text-white sm:px-8 sm:text-2xl">
                     {item.event}
                   </h3>
-                  <h6 className="italic text-slate-300 text-lg font-bold text-end justify-end px-8 uppercase">{item.date}</h6>
+                  <h6 className="px-4 text-end text-base font-bold uppercase italic text-slate-300 sm:px-8 sm:text-lg">{item.date}</h6>
                 </div>
 
-                <div className="relative w-full h-20 px-8">
+                <div className="relative h-20 w-full px-4 sm:px-8">
                   <Image
                     src={ICON}
                     alt="logo image"
